@@ -21,6 +21,11 @@ Node.js API · WebSocket stream · React Native mobile dashboard
 </div>
 
 ---
+<img
+  src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3iIfVJwWmLGrLuvR_lOiP0ffOAvM4IxS8MrC3A7ZSdg&s=10"
+  alt="Threat intelligence preview"
+  width="600"
+/>
 
 ## ✦ Project overview
 
@@ -38,6 +43,12 @@ Sentinel / Intel is a full-stack starter for a mobile threat intelligence experi
 | **Signal triage** | Severity filters, category, source, confidence, and relative time |
 | **Resilient preview** | Mobile app has sample indicators when the API is unavailable |
 | **Expo workflow** | Start on a simulator, device, or web preview |
+
+<img
+  src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ22Xq3frthpj6u68c3ObPdf4WzWOk9isyM5DphZlrWqw&s=10"
+  alt="Threat intelligence preview"
+  width="600"
+/>
 
 ## 🖥 Interface preview
 
