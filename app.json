@@ -1,0 +1,13 @@
+{
+  "expo": {
+    "name": "Sentinel Intelligence",
+    "slug": "sentinel-intelligence",
+    "scheme": "sentinelintel",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "splash": { "backgroundColor": "#080c12" },
+    "ios": { "supportsTablet": true },
+    "android": { "adaptiveIcon": { "backgroundColor": "#080c12" } }
+  }
+}

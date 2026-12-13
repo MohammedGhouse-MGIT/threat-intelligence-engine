@@ -1,0 +1,11 @@
+{
+  "name": "threat-intelligence-engine",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Real-time threat intelligence demo platform with Node.js and React Native.",
+  "workspaces": ["server", "mobile"],
+  "scripts": {
+    "dev:server": "npm run dev --workspace server",
+    "start:mobile": "npm run start --workspace mobile"
+  }
+}
